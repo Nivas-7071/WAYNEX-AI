@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAYNEX AI — Career Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <a href="index.html" class="sidebar-brand">
+        <div class="logo-icon">W</div>
+        <div>
+          <div class="logo-text">WAYNEX <span class="gradient-text">AI</span></div>
+          <div style="font-size: 0.72rem; color: var(--text-muted);">Discover. Develop. Become.</div>
+        </div>
+      </a>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        <button class="nav-item active" data-view="profile">👤 Onboarding Profile</button>
+        <button class="nav-item" data-view="career">🧭 Career Exploration</button>
+        <button class="nav-item" data-view="assess">⚡ Skill Assessment</button>
+        <button class="nav-item" data-view="gaps">📊 Skill Gap Analysis</button>
+        <button class="nav-item" data-view="roadmap">🗺️ Personalised Roadmap</button>
+        <button class="nav-item" data-view="projects">🛠️ Projects</button>
+        <button class="nav-item" data-view="dashboard">📈 Progress Dashboard</button>
+        <button class="nav-item" data-view="interview">🎯 Interview Prep</button>
+        <button class="nav-item" data-view="settings">⚙️ Settings (API Key)</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="index.html" class="btn btn-secondary btn-sm">← Back to Home</a>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-area">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+          <div class="student-pill">
+            <span>🎓</span>
+            <span id="topStudentName">Guest Student</span>
+            <span id="topCareerBadge" class="badge badge-purple" style="display:none;"></span>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <span id="aiModeBadge" class="badge badge-warning">Offline Mode</span>
+          <button id="loadDemoBtn" class="btn btn-cyan btn-sm">Load demo student</button>
+          <button id="resetDataBtn" class="btn btn-danger btn-sm">Reset data</button>
+        </div>
+      </header>
+
+      <!-- Journey Stepper -->
+      <div class="stepper-bar" id="journeyStepper">
+        <button class="stepper-step active" data-view="profile">1. Profile</button>
+        <div class="stepper-divider"></div>
+        <button class="stepper-step" data-view="career">2. Career</button>
+        <div class="stepper-divider"></div>
+        <button class="stepper-step" data-view="assess">3. Assess</button>
+        <div class="stepper-divider"></div>
+        <button class="stepper-step" data-view="gaps">4. Gaps</button>
+        <div class="stepper-divider"></div>
+        <button class="stepper-step" data-view="roadmap">5. Roadmap</button>
+      </div>
+
+      <!-- Dynamic Page Content -->
+      <main id="pageContent" class="page-content"></main>
+    </div>
+  </div>
+
+  <!-- Scripts (order matters) -->
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/fallback-data.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
