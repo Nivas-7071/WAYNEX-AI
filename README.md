@@ -2,9 +2,9 @@
 **Discover. Develop. Become.**
 
 An AI-Powered Career Development Platform built for the **UnsaidTalks** hackathon, designed to guide students and fresh graduates from career confusion to job readiness.
-https://github.com/user-attachments/assets/87e9fa4b-2712-472b-910f-63cb845bb0a9
----
 
+---
+https://github.com/user-attachments/assets/87e9fa4b-2712-472b-910f-63cb845bb0a9
 ## Problem
 Students and fresh graduates struggle to decide which tech career to pursue, which skills to prioritize, how to prepare for internships and interviews, which topics to study, and whether they are making real progress. Instead of a clear path, they rely on scattered tutorials and generic roadmaps.
 
