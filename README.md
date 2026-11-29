@@ -1,6 +1,6 @@
 # WAYNEX AI
 **Discover. Develop. Become.**
-
+https://github.com/user-attachments/assets/87e9fa4b-2712-472b-910f-63cb845bb0a9
 An AI-Powered Career Development Platform built for the **UnsaidTalks** hackathon, designed to guide students and fresh graduates from career confusion to job readiness.
 
 ---
